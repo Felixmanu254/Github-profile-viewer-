@@ -1,2 +1,8 @@
-# Github-profile-viewer-
-A lightweight web app that lets you search any GitHub username and instantly view their profile details. Built with HTML, CSS, and JavaScript, it fetches live data from the GitHub API.
+# GitHub Profile Viewer
+
+A lightweight web app for searching a GitHub username and viewing public profile details. The app fetches live information from the GitHub API and presents profile and repository data in a simple interface.
+
+## Links
+
+- [Live demo](https://github-profile-viewer-tau-seven.vercel.app)
+- [Source code](https://github.com/Felixmanu254/Github-profile-viewer-)
